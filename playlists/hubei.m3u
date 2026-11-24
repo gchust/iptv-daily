@@ -1,5 +1,7 @@
 #EXTM3U
-# Verified at 2026-11-23T03:10:58+00:00; short media samples, no uptime guarantee.
+# Verified at 2026-11-24T06:35:25+00:00; short media samples, no uptime guarantee.
+#EXTINF:-1 tvg-name="十堰新闻" group-title="湖北地方台",十堰新闻
+http://61.184.94.75:83/hls/stream0.m3u8
 #EXTINF:-1 tvg-name="湖北IPTV导视" group-title="湖北地方台",湖北IPTV导视
 http://hiliu.myds.me:18088/rtp/239.69.1.65:10030
 #EXTINF:-1 tvg-name="湖北垄上" group-title="湖北地方台",湖北垄上
@@ -12,8 +14,10 @@ http://58.19.32.207:4022/rtp/239.254.96.182:9172
 http://hiliu.myds.me:18088/rtp/239.254.96.180:9160
 #EXTINF:-1 tvg-name="湖北教育频道" group-title="湖北地方台",湖北教育频道
 http://58.19.32.207:4022/rtp/239.254.96.180:9160
+#EXTINF:-1 tvg-name="湖北电视台" group-title="湖北地方台",湖北电视台
+http://hiliu.myds.me:18088/rtp/239.254.96.177:9142
 #EXTINF:-1 tvg-name="湖北经视" group-title="湖北地方台",湖北经视
-http://hiliu.myds.me:18088/rtp/239.254.96.178:9148
+http://58.19.32.207:4022/rtp/239.254.96.178:9148
 #EXTINF:-1 tvg-name="湖北综合频道" group-title="湖北地方台",湖北综合频道
 http://58.19.32.207:4022/rtp/239.254.96.177:9142
 #EXTINF:-1 tvg-name="长阳综合" group-title="湖北地方台",长阳综合

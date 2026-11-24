@@ -1,20 +1,20 @@
 {
   "state": "ok",
-  "last_attempt_at": "2026-11-23T03:10:58+00:00",
-  "last_success_at": "2026-11-23T03:10:58+00:00",
+  "last_attempt_at": "2026-11-24T06:35:25+00:00",
+  "last_success_at": "2026-11-24T06:35:25+00:00",
   "sample_seconds": 20,
   "ocr_enabled": true,
-  "candidate_urls": 20572,
+  "candidate_urls": 20823,
   "tested_urls": 1600,
-  "passed_urls": 140,
-  "unique_channels": 130,
-  "regional_channels": 97,
+  "passed_urls": 157,
+  "unique_channels": 146,
+  "regional_channels": 111,
   "failed_sources": [
     "okay 汇集"
   ],
   "runner": "GitHub Actions",
-  "run_url": "https://github.com/gchust/iptv-daily/actions/runs/45102884290",
-  "duration_seconds": 933.1,
+  "run_url": "https://github.com/gchust/iptv-daily/actions/runs/45338454372",
+  "duration_seconds": 1479.5,
   "publication_note": "Only URLs passing this run are published.",
   "requested_channels": [
     {
@@ -23,13 +23,14 @@
       "passed_urls": 2,
       "failure_reasons": {
         "invalid_or_unreachable_hls": 17,
-        "decode_failed": 9,
         "identity_unconfirmed": 1,
-        "media_errors": 2
+        "media_errors": 1,
+        "decode_failed": 8,
+        "incomplete_sample": 2
       }
     }
   ],
-  "hubei_channels": 9,
+  "hubei_channels": 11,
   "wuhan_channels": 0,
   "upstream_count": 22
 }
