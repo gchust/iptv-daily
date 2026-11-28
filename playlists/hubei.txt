@@ -1,9 +1,8 @@
 湖北地方台,#genre#
 十堰新闻,http://61.184.94.75:83/hls/stream0.m3u8
-宜昌旅游生活,https://liveplay.ycrmt.cn/sxgd/lysh.m3u8
-江夏综合,http://59.175.226.142:280/gb28181/xwzh.m3u8?zhubdhttp://hbqjdb.chinashadt.com:2035/live/3.stream/playlist.m3u8
 湖北IPTV导视,http://hiliu.myds.me:18088/rtp/239.69.1.65:10030
 湖北垄上,http://hiliu.myds.me:18088/rtp/239.254.96.184:9184
 湖北教育,http://hiliu.myds.me:18088/rtp/239.254.96.180:9160
 湖北电视台,http://hiliu.myds.me:18088/rtp/239.254.96.177:9142
-湖北经视,http://hiliu.myds.me:18088/rtp/239.254.96.178:9148
+湖北经视,http://221.232.196.76:7777/tsfile/live/0132_3.m3u8?key=txiptv&playlive=1&authid=0
+荆门新闻综合,https://jingmen-live21.cjyun.org/10101/s10101-jmnews.m3u8?auth_key=1798732799-ced13be0a8ae11efa7dfa7dfd677b8f3-0-9bbdf1e961c3ba64dcd8d00f6d5dfff0
