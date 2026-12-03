@@ -1,36 +1,37 @@
 {
   "state": "ok",
-  "last_attempt_at": "2026-12-02T17:54:32+00:00",
-  "last_success_at": "2026-12-02T17:54:32+00:00",
+  "last_attempt_at": "2026-12-03T21:54:26+00:00",
+  "last_success_at": "2026-12-03T21:54:26+00:00",
   "sample_seconds": 20,
   "ocr_enabled": true,
-  "candidate_urls": 20132,
+  "candidate_urls": 20140,
   "tested_urls": 1600,
-  "passed_urls": 118,
-  "unique_channels": 111,
-  "regional_channels": 78,
+  "passed_urls": 111,
+  "unique_channels": 105,
+  "regional_channels": 75,
   "failed_sources": [
     "okay 汇集",
     "jmheqiao 地方频道"
   ],
   "runner": "GitHub Actions",
-  "run_url": "https://github.com/gchust/iptv-daily/actions/runs/46934090568",
-  "duration_seconds": 929.4,
+  "run_url": "https://github.com/gchust/iptv-daily/actions/runs/47208667992",
+  "duration_seconds": 966.9,
   "publication_note": "Only URLs passing this run are published.",
   "requested_channels": [
     {
       "name": "湖北经视",
-      "tested_urls": 32,
-      "passed_urls": 3,
+      "tested_urls": 31,
+      "passed_urls": 2,
       "failure_reasons": {
-        "invalid_or_unreachable_hls": 18,
+        "invalid_or_unreachable_hls": 16,
         "identity_unconfirmed": 1,
+        "incomplete_sample": 2,
         "decode_failed": 9,
         "media_errors": 1
       }
     }
   ],
-  "hubei_channels": 8,
-  "wuhan_channels": 1,
+  "hubei_channels": 6,
+  "wuhan_channels": 0,
   "upstream_count": 22
 }
