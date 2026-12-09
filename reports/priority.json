@@ -1,10 +1,10 @@
 {
   "state": "ok",
-  "checked_at": "2026-12-08T08:03:03+00:00",
+  "checked_at": "2026-12-09T07:07:24+00:00",
   "sample_seconds": 20,
   "ocr_enabled": true,
   "runner": "GitHub Actions",
-  "run_url": "https://github.com/gchust/iptv-daily/actions/runs/48013511693",
+  "run_url": "https://github.com/gchust/iptv-daily/actions/runs/48247196908",
   "tested_urls": 30,
   "passed_urls": 1,
   "channels": [
@@ -19,19 +19,20 @@
         "https://raw.githubusercontent.com/huaxiong96/TVBOX/HEAD/IPTV/%E6%B9%96%E5%8C%97%E7%94%B5%E4%BF%A1%E7%BB%84%E6%92%AD.txt"
       ],
       "custom": true,
-      "checked_at": "2026-12-08T07:47:46+00:00",
+      "checked_at": "2026-12-09T06:54:12+00:00",
       "ok": true,
       "reason": "passed",
-      "seconds": 19.72,
-      "frames": 475,
+      "seconds": 19.8,
+      "frames": 479,
       "resolution": "720x576",
-      "audio_rms_db": -25.269883,
+      "audio_rms_db": -25.026256,
       "max_black_seconds": 0,
       "max_freeze_seconds": 0,
       "errors": [],
       "ocr_checked": true,
-      "ocr_elapsed_seconds": 0.89,
-      "elapsed_seconds": 22.2
+      "ocr_elapsed_seconds": 0.67,
+      "elapsed_seconds": 21.44,
+      "retry_after": "incomplete_sample"
     }
   ],
   "results": [
@@ -45,18 +46,18 @@
         "https://raw.githubusercontent.com/CCSH/IPTV/main/live.txt"
       ],
       "custom": false,
-      "checked_at": "2026-12-08T07:47:05+00:00",
+      "checked_at": "2026-12-09T06:53:28+00:00",
       "ok": false,
       "reason": "incomplete_sample",
-      "seconds": 11.7,
-      "frames": 598,
+      "seconds": 2.88,
+      "frames": 498,
       "resolution": "1280x720",
-      "audio_rms_db": -13.563822,
+      "audio_rms_db": -12.027928,
       "max_black_seconds": 0,
       "max_freeze_seconds": 0,
       "errors": [],
-      "elapsed_seconds": 3.2,
-      "retry_after": "decode_failed"
+      "elapsed_seconds": 3.18,
+      "retry_after": "invalid_or_unreachable_hls"
     },
     {
       "name": "湖北经视",
@@ -68,7 +69,7 @@
         "https://raw.githubusercontent.com/doubwing/iptv-5/main/list.txt"
       ],
       "custom": false,
-      "checked_at": "2026-12-08T07:47:13+00:00",
+      "checked_at": "2026-12-09T06:53:36+00:00",
       "ok": false,
       "reason": "invalid_or_unreachable_hls",
       "error": "<urlopen error timed out>",
@@ -85,11 +86,11 @@
         "https://raw.githubusercontent.com/bravenavigator/link/main/live.txt"
       ],
       "custom": false,
-      "checked_at": "2026-12-08T07:47:04+00:00",
+      "checked_at": "2026-12-09T06:53:08+00:00",
       "ok": false,
       "reason": "invalid_or_unreachable_hls",
       "error": "<urlopen error [Errno 111] Connection refused>",
-      "elapsed_seconds": 0.25,
+      "elapsed_seconds": 0.22,
       "retry_after": "invalid_or_unreachable_hls"
     },
     {
@@ -104,11 +105,11 @@
         "https://raw.githubusercontent.com/xiaoran67/update/main/output/simple/full.txt"
       ],
       "custom": false,
-      "checked_at": "2026-12-08T07:47:04+00:00",
+      "checked_at": "2026-12-09T06:53:16+00:00",
       "ok": false,
       "reason": "invalid_or_unreachable_hls",
       "error": "not an HLS playlist",
-      "elapsed_seconds": 0.04,
+      "elapsed_seconds": 0.12,
       "retry_after": "invalid_or_unreachable_hls"
     },
     {
@@ -121,21 +122,11 @@
         "https://raw.githubusercontent.com/CCSH/IPTV/main/live.txt"
       ],
       "custom": false,
-      "checked_at": "2026-12-08T07:47:09+00:00",
+      "checked_at": "2026-12-09T06:53:16+00:00",
       "ok": false,
-      "reason": "decode_failed",
-      "seconds": 0,
-      "frames": 0,
-      "resolution": null,
-      "audio_rms_db": null,
-      "max_black_seconds": 0,
-      "max_freeze_seconds": 0,
-      "errors": [
-        "[in#0 @ 0x5c6c9fbcf380] Error opening input: Invalid data found when processing input",
-        "Error opening input file http://198.204.228.26/live/hbjs.m3u8.",
-        "Error opening input files: Invalid data found when processing input"
-      ],
-      "elapsed_seconds": 1.17,
+      "reason": "invalid_or_unreachable_hls",
+      "error": "not an HLS playlist",
+      "elapsed_seconds": 0.12,
       "retry_after": "invalid_or_unreachable_hls"
     },
     {
@@ -148,7 +139,7 @@
         "data/custom.m3u"
       ],
       "custom": true,
-      "checked_at": "2026-12-08T07:47:12+00:00",
+      "checked_at": "2026-12-09T06:53:24+00:00",
       "ok": false,
       "reason": "identity_unconfirmed",
       "error": "<urlopen error timed out>",
@@ -167,7 +158,7 @@
     },
     {
       "name": "湖北经视",
-      "url": "http://38.75.136.137:82/live2/hbtv.m3u8?id=hbjs&usign=Q8YDG59KHnwFasdG9j2Urg@@Referer=https://m.hbtv.com.cn/@@",
+      "url": "http://38.75.136.137:82/live2/hbtv.m3u8?id=hbjs&usign=eg42dLSD0GGvD09yCQbaww@@Referer=https://m.hbtv.com.cn/@@",
       "group": "湖北频道",
       "region": "湖北",
       "kind": "地方台",
@@ -175,11 +166,11 @@
         "https://raw.githubusercontent.com/CCSH/IPTV/main/live.txt"
       ],
       "custom": false,
-      "checked_at": "2026-12-08T07:47:05+00:00",
+      "checked_at": "2026-12-09T06:53:07+00:00",
       "ok": false,
       "reason": "invalid_or_unreachable_hls",
       "error": "not an HLS playlist",
-      "elapsed_seconds": 0.12,
+      "elapsed_seconds": 0.07,
       "retry_after": "invalid_or_unreachable_hls"
     },
     {
@@ -192,11 +183,11 @@
         "https://raw.githubusercontent.com/CCSH/IPTV/main/live.txt"
       ],
       "custom": false,
-      "checked_at": "2026-12-08T07:47:05+00:00",
+      "checked_at": "2026-12-09T06:53:07+00:00",
       "ok": false,
       "reason": "invalid_or_unreachable_hls",
       "error": "not an HLS playlist",
-      "elapsed_seconds": 0.13,
+      "elapsed_seconds": 0.07,
       "retry_after": "invalid_or_unreachable_hls"
     },
     {
@@ -211,11 +202,11 @@
         "https://raw.githubusercontent.com/bravenavigator/link/main/live.txt"
       ],
       "custom": false,
-      "checked_at": "2026-12-08T07:47:05+00:00",
+      "checked_at": "2026-12-09T06:53:07+00:00",
       "ok": false,
       "reason": "invalid_or_unreachable_hls",
       "error": "not an HLS playlist",
-      "elapsed_seconds": 0.13,
+      "elapsed_seconds": 0.07,
       "retry_after": "invalid_or_unreachable_hls"
     },
     {
@@ -228,7 +219,7 @@
         "data/custom.m3u"
       ],
       "custom": true,
-      "checked_at": "2026-12-08T07:47:10+00:00",
+      "checked_at": "2026-12-09T06:53:13+00:00",
       "ok": false,
       "reason": "decode_failed",
       "seconds": 0,
@@ -238,7 +229,7 @@
       "max_black_seconds": 0,
       "max_freeze_seconds": 0,
       "errors": [
-        "[in#0 @ 0x64b21d028380] Error opening input: Connection timed out",
+        "[in#0 @ 0x6368bd3a6380] Error opening input: Connection timed out",
         "Error opening input file http://58.19.32.207:4022/rtp/239.254.96.178:9148.",
         "Error opening input files: Connection timed out"
       ],
@@ -255,7 +246,7 @@
         "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/%E5%9B%BD%E5%86%85%E7%94%B5%E8%A7%86%E5%8F%B0202509.m3u"
       ],
       "custom": false,
-      "checked_at": "2026-12-08T07:47:12+00:00",
+      "checked_at": "2026-12-09T06:53:16+00:00",
       "ok": false,
       "reason": "invalid_or_unreachable_hls",
       "error": "<urlopen error timed out>",
@@ -272,7 +263,7 @@
         "https://raw.githubusercontent.com/bravenavigator/link/main/live.txt"
       ],
       "custom": false,
-      "checked_at": "2026-12-08T07:47:28+00:00",
+      "checked_at": "2026-12-09T06:53:32+00:00",
       "ok": false,
       "reason": "invalid_or_unreachable_hls",
       "error": "<urlopen error timed out>",
@@ -289,7 +280,7 @@
         "https://raw.githubusercontent.com/suxuang/myIPTV/main/back/ipv6.txt"
       ],
       "custom": false,
-      "checked_at": "2026-12-08T07:47:13+00:00",
+      "checked_at": "2026-12-09T06:53:36+00:00",
       "ok": false,
       "reason": "invalid_or_unreachable_hls",
       "error": "<urlopen error timed out>",
@@ -306,11 +297,11 @@
         "https://raw.githubusercontent.com/bravenavigator/link/main/live.txt"
       ],
       "custom": false,
-      "checked_at": "2026-12-08T07:47:09+00:00",
+      "checked_at": "2026-12-09T06:53:16+00:00",
       "ok": false,
       "reason": "invalid_or_unreachable_hls",
       "error": "<urlopen error [Errno 111] Connection refused>",
-      "elapsed_seconds": 0.23,
+      "elapsed_seconds": 0.2,
       "retry_after": "invalid_or_unreachable_hls"
     },
     {
@@ -323,7 +314,7 @@
         "https://raw.githubusercontent.com/maowei1125/spider-iptv/main/source/multicast/%E6%B9%96%E5%8C%97-%E7%94%B5%E4%BF%A1-239.69.1.m3u"
       ],
       "custom": false,
-      "checked_at": "2026-12-08T07:47:08+00:00",
+      "checked_at": "2026-12-09T06:53:33+00:00",
       "ok": false,
       "reason": "decode_failed",
       "seconds": 0,
@@ -333,11 +324,11 @@
       "max_black_seconds": 0,
       "max_freeze_seconds": 0,
       "errors": [
-        "[in#0 @ 0x5a75af87e380] Error opening input: Connection timed out",
+        "[in#0 @ 0x56a1866d1380] Error opening input: Connection timed out",
         "Error opening input file http://59.173.49.7:8787/rtp/239.69.1.41:9886.",
         "Error opening input files: Connection timed out"
       ],
-      "elapsed_seconds": 5.05,
+      "elapsed_seconds": 5.04,
       "retry_after": "decode_failed"
     },
     {
@@ -350,7 +341,7 @@
         "https://raw.githubusercontent.com/CCSH/IPTV/main/assets/test.txt"
       ],
       "custom": false,
-      "checked_at": "2026-12-08T07:47:13+00:00",
+      "checked_at": "2026-12-09T06:53:36+00:00",
       "ok": false,
       "reason": "invalid_or_unreachable_hls",
       "error": "<urlopen error timed out>",
@@ -367,11 +358,11 @@
         "https://raw.githubusercontent.com/CCSH/IPTV/main/live.txt"
       ],
       "custom": false,
-      "checked_at": "2026-12-08T07:47:09+00:00",
+      "checked_at": "2026-12-09T06:53:08+00:00",
       "ok": false,
       "reason": "invalid_or_unreachable_hls",
       "error": "not an HLS playlist",
-      "elapsed_seconds": 0.23,
+      "elapsed_seconds": 0.15,
       "retry_after": "invalid_or_unreachable_hls"
     },
     {
@@ -384,7 +375,7 @@
         "https://raw.githubusercontent.com/cjh19831115/Meroser/main/IPTV-tvbox.txt"
       ],
       "custom": false,
-      "checked_at": "2026-12-08T07:47:04+00:00",
+      "checked_at": "2026-12-09T06:53:06+00:00",
       "ok": false,
       "reason": "invalid_or_unreachable_hls",
       "error": "<urlopen error [Errno 101] Network is unreachable>",
@@ -401,7 +392,7 @@
         "https://raw.githubusercontent.com/huaxiong96/TVBOX/HEAD/IPTV/%E6%B9%96%E5%8C%97%E7%94%B5%E4%BF%A1%E7%BB%84%E6%92%AD.txt"
       ],
       "custom": false,
-      "checked_at": "2026-12-08T07:47:14+00:00",
+      "checked_at": "2026-12-09T06:53:32+00:00",
       "ok": false,
       "reason": "decode_failed",
       "seconds": 0,
@@ -411,11 +402,11 @@
       "max_black_seconds": 0,
       "max_freeze_seconds": 0,
       "errors": [
-        "[in#0 @ 0x5a41f878b380] Error opening input: Connection timed out",
+        "[in#0 @ 0x628ec8a7c380] Error opening input: Connection timed out",
         "Error opening input file http://bk.myds.me:8899/rtp/239.254.96.178:9148.",
         "Error opening input files: Connection timed out"
       ],
-      "elapsed_seconds": 5.29,
+      "elapsed_seconds": 5.08,
       "retry_after": "decode_failed"
     },
     {
@@ -428,7 +419,7 @@
         "https://raw.githubusercontent.com/huaxiong96/TVBOX/HEAD/IPTV/%E6%B9%96%E5%8C%97%E7%94%B5%E4%BF%A1%E7%BB%84%E6%92%AD.txt"
       ],
       "custom": false,
-      "checked_at": "2026-12-08T07:47:25+00:00",
+      "checked_at": "2026-12-09T06:53:21+00:00",
       "ok": false,
       "reason": "decode_failed",
       "seconds": 0,
@@ -438,11 +429,11 @@
       "max_black_seconds": 0,
       "max_freeze_seconds": 0,
       "errors": [
-        "[in#0 @ 0x60edb2ba8380] Error opening input: Connection timed out",
+        "[in#0 @ 0x55dd5e071380] Error opening input: Connection timed out",
         "Error opening input file http://bk.myds.me:8899/rtp/239.69.1.41:9886.",
         "Error opening input files: Connection timed out"
       ],
-      "elapsed_seconds": 5.08,
+      "elapsed_seconds": 5.13,
       "retry_after": "decode_failed"
     },
     {
@@ -455,7 +446,7 @@
         "https://raw.githubusercontent.com/githubhc20/tv/main/tvv.txt"
       ],
       "custom": false,
-      "checked_at": "2026-12-08T07:47:11+00:00",
+      "checked_at": "2026-12-09T06:53:07+00:00",
       "ok": false,
       "reason": "decode_failed",
       "seconds": 0,
@@ -465,11 +456,11 @@
       "max_black_seconds": 0,
       "max_freeze_seconds": 0,
       "errors": [
-        "[in#0 @ 0x64bb3826d380] Error opening input: Network is unreachable",
+        "[in#0 @ 0x55d49c067380] Error opening input: Network is unreachable",
         "Error opening input file http://dd.ikhs.cn:8880/udp/239.69.1.41:9886.",
         "Error opening input files: Network is unreachable"
       ],
-      "elapsed_seconds": 0.31,
+      "elapsed_seconds": 0.28,
       "retry_after": "decode_failed"
     },
     {
@@ -483,19 +474,20 @@
         "https://raw.githubusercontent.com/huaxiong96/TVBOX/HEAD/IPTV/%E6%B9%96%E5%8C%97%E7%94%B5%E4%BF%A1%E7%BB%84%E6%92%AD.txt"
       ],
       "custom": true,
-      "checked_at": "2026-12-08T07:47:46+00:00",
+      "checked_at": "2026-12-09T06:54:12+00:00",
       "ok": true,
       "reason": "passed",
-      "seconds": 19.72,
-      "frames": 475,
+      "seconds": 19.8,
+      "frames": 479,
       "resolution": "720x576",
-      "audio_rms_db": -25.269883,
+      "audio_rms_db": -25.026256,
       "max_black_seconds": 0,
       "max_freeze_seconds": 0,
       "errors": [],
       "ocr_checked": true,
-      "ocr_elapsed_seconds": 0.89,
-      "elapsed_seconds": 22.2
+      "ocr_elapsed_seconds": 0.67,
+      "elapsed_seconds": 21.44,
+      "retry_after": "incomplete_sample"
     },
     {
       "name": "湖北经视",
@@ -507,21 +499,21 @@
         "https://raw.githubusercontent.com/huaxiong96/TVBOX/HEAD/IPTV/%E6%B9%96%E5%8C%97%E7%94%B5%E4%BF%A1%E7%BB%84%E6%92%AD.txt"
       ],
       "custom": false,
-      "checked_at": "2026-12-08T07:47:24+00:00",
+      "checked_at": "2026-12-09T06:53:29+00:00",
       "ok": false,
       "reason": "media_errors",
-      "seconds": 19.88,
-      "frames": 344,
+      "seconds": 19.8,
+      "frames": 405,
       "resolution": "1920x1080",
-      "audio_rms_db": -25.208484,
+      "audio_rms_db": -23.156904,
       "max_black_seconds": 0,
       "max_freeze_seconds": 0,
       "errors": [
-        "[mpegts @ 0x5b6f9acd4640] Packet corrupt (stream = 0, dts = 7414305273).",
-        "[mpegts @ 0x5b6f9acd4640] Packet corrupt (stream = 0, dts = 7414420473).",
-        "[mpegts @ 0x5b6f9acd4640] Packet corrupt (stream = 0, dts = 7414445673)."
+        "[mpegts @ 0x5c6d42f7c640] Packet corrupt (stream = 0, dts = 6309289081).",
+        "[mpegts @ 0x5c6d42f7c640] Packet corrupt (stream = 0, dts = 6309328681).",
+        "[mpegts @ 0x5c6d42f7c640] Packet corrupt (stream = 0, dts = 6309357481)."
       ],
-      "elapsed_seconds": 22.03,
+      "elapsed_seconds": 22.16,
       "retry_after": "media_errors"
     },
     {
@@ -534,7 +526,7 @@
         "https://raw.githubusercontent.com/bravenavigator/link/main/live.txt"
       ],
       "custom": false,
-      "checked_at": "2026-12-08T07:47:06+00:00",
+      "checked_at": "2026-12-09T06:53:17+00:00",
       "ok": false,
       "reason": "decode_failed",
       "seconds": 0,
@@ -544,11 +536,11 @@
       "max_black_seconds": 0,
       "max_freeze_seconds": 0,
       "errors": [
-        "[in#0 @ 0x571860a2d380] Error opening input: Connection refused",
+        "[in#0 @ 0x654d6dd6a380] Error opening input: Connection refused",
         "Error opening input file http://home.sylaigym.top:8887/rtp/239.69.1.41:9886.",
         "Error opening input files: Connection refused"
       ],
-      "elapsed_seconds": 0.56,
+      "elapsed_seconds": 0.48,
       "retry_after": "decode_failed"
     },
     {
@@ -561,7 +553,7 @@
         "https://raw.githubusercontent.com/reysc/M3U8/master/lt.txt"
       ],
       "custom": false,
-      "checked_at": "2026-12-08T07:47:10+00:00",
+      "checked_at": "2026-12-09T06:53:17+00:00",
       "ok": false,
       "reason": "decode_failed",
       "seconds": 0,
@@ -571,11 +563,11 @@
       "max_black_seconds": 0,
       "max_freeze_seconds": 0,
       "errors": [
-        "[tcp @ 0x557786ff0b80] Failed to resolve hostname httpdvb.slave.homed.hrtn.net: Name or service not known",
-        "[in#0 @ 0x557786fed380] Error opening input: Input/output error",
+        "[tcp @ 0x590f983a0b80] Failed to resolve hostname httpdvb.slave.homed.hrtn.net: Name or service not known",
+        "[in#0 @ 0x590f9839d380] Error opening input: Input/output error",
         "Error opening input file http://httpdvb.slave.homed.hrtn.net/playurl?playtype=live&protocol=hls&accesstoken=R5D22D2B7U309E0093K7735BBEDIAC2DC601PBM3187915V10453Z6B7EDWE3620470C71&&playtoken=&programid=4200000145.m3u8."
       ],
-      "elapsed_seconds": 0.25,
+      "elapsed_seconds": 0.27,
       "retry_after": "decode_failed"
     },
     {
@@ -588,7 +580,7 @@
         "https://raw.githubusercontent.com/xisohi/CHINA-IPTV/main/Unicast/hubei/mobile.txt"
       ],
       "custom": false,
-      "checked_at": "2026-12-08T07:47:22+00:00",
+      "checked_at": "2026-12-09T06:53:24+00:00",
       "ok": false,
       "reason": "invalid_or_unreachable_hls",
       "error": "<urlopen error [Errno 101] Network is unreachable>",
@@ -605,7 +597,7 @@
         "https://raw.githubusercontent.com/huaxiong96/TVBOX/HEAD/IPTV/%E6%B9%96%E5%8C%97%E7%94%B5%E4%BF%A1%E7%BB%84%E6%92%AD.txt"
       ],
       "custom": false,
-      "checked_at": "2026-12-08T07:47:06+00:00",
+      "checked_at": "2026-12-09T06:53:22+00:00",
       "ok": false,
       "reason": "decode_failed",
       "seconds": 0,
@@ -615,11 +607,11 @@
       "max_black_seconds": 0,
       "max_freeze_seconds": 0,
       "errors": [
-        "[in#0 @ 0x5d6d85996380] Error opening input: Connection refused",
+        "[in#0 @ 0x5b9860b77380] Error opening input: Connection refused",
         "Error opening input file http://laopo995mz.gicp.net:88/rtp/239.254.96.178:9148.",
         "Error opening input files: Connection refused"
       ],
-      "elapsed_seconds": 3.23,
+      "elapsed_seconds": 0.76,
       "retry_after": "decode_failed"
     },
     {
@@ -632,7 +624,7 @@
         "https://raw.githubusercontent.com/huaxiong96/TVBOX/HEAD/IPTV/%E6%B9%96%E5%8C%97%E7%94%B5%E4%BF%A1%E7%BB%84%E6%92%AD.txt"
       ],
       "custom": false,
-      "checked_at": "2026-12-08T07:47:05+00:00",
+      "checked_at": "2026-12-09T06:53:25+00:00",
       "ok": false,
       "reason": "decode_failed",
       "seconds": 0,
@@ -642,11 +634,11 @@
       "max_black_seconds": 0,
       "max_freeze_seconds": 0,
       "errors": [
-        "[in#0 @ 0x63e7dfe41380] Error opening input: Connection refused",
+        "[in#0 @ 0x5ca9e9963380] Error opening input: Connection refused",
         "Error opening input file http://laopo995mz.gicp.net:88/rtp/239.69.1.41:9886.",
         "Error opening input files: Connection refused"
       ],
-      "elapsed_seconds": 0.81,
+      "elapsed_seconds": 1.52,
       "retry_after": "decode_failed"
     },
     {
@@ -659,7 +651,7 @@
         "https://raw.githubusercontent.com/xisohi/CHINA-IPTV/main/Unicast/hubei/mobile.txt"
       ],
       "custom": false,
-      "checked_at": "2026-12-08T07:47:21+00:00",
+      "checked_at": "2026-12-09T06:53:24+00:00",
       "ok": false,
       "reason": "invalid_or_unreachable_hls",
       "error": "<urlopen error [Errno 101] Network is unreachable>",
@@ -677,11 +669,11 @@
         "https://raw.githubusercontent.com/bravenavigator/link/main/live.txt"
       ],
       "custom": false,
-      "checked_at": "2026-12-08T07:47:13+00:00",
+      "checked_at": "2026-12-09T06:53:14+00:00",
       "ok": false,
       "reason": "invalid_or_unreachable_hls",
       "error": "The read operation timed out",
-      "elapsed_seconds": 8.02,
+      "elapsed_seconds": 8.04,
       "retry_after": "invalid_or_unreachable_hls"
     }
   ],
