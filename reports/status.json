@@ -1,21 +1,21 @@
 {
   "state": "ok",
-  "last_attempt_at": "2026-12-09T07:07:24+00:00",
-  "last_success_at": "2026-12-09T07:07:24+00:00",
+  "last_attempt_at": "2026-12-10T10:48:15+00:00",
+  "last_success_at": "2026-12-10T10:48:15+00:00",
   "sample_seconds": 20,
   "ocr_enabled": true,
-  "candidate_urls": 20688,
+  "candidate_urls": 20701,
   "tested_urls": 1600,
-  "passed_urls": 164,
-  "unique_channels": 159,
-  "regional_channels": 117,
+  "passed_urls": 156,
+  "unique_channels": 147,
+  "regional_channels": 98,
   "failed_sources": [
     "okay 汇集",
     "jmheqiao 地方频道"
   ],
   "runner": "GitHub Actions",
-  "run_url": "https://github.com/gchust/iptv-daily/actions/runs/48247196908",
-  "duration_seconds": 879.8,
+  "run_url": "https://github.com/gchust/iptv-daily/actions/runs/48526097894",
+  "duration_seconds": 912.2,
   "publication_note": "Only URLs passing this run are published.",
   "requested_channels": [
     {
@@ -23,15 +23,14 @@
       "tested_urls": 30,
       "passed_urls": 1,
       "failure_reasons": {
-        "incomplete_sample": 1,
         "invalid_or_unreachable_hls": 17,
         "identity_unconfirmed": 1,
-        "decode_failed": 9,
+        "decode_failed": 10,
         "media_errors": 1
       }
     }
   ],
-  "hubei_channels": 10,
-  "wuhan_channels": 2,
+  "hubei_channels": 7,
+  "wuhan_channels": 1,
   "upstream_count": 22
 }
