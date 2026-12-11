@@ -1,7 +1,7 @@
 #EXTM3U
-# Verified at 2026-12-10T10:48:15+00:00; short media samples, no uptime guarantee.
-#EXTINF:-1 tvg-name="江夏综合" group-title="湖北地方台",江夏综合
-http://59.175.226.142:280/gb28181/xwzh.m3u8
+# Verified at 2026-12-11T11:53:14+00:00; short media samples, no uptime guarantee.
+#EXTINF:-1 tvg-name="宜昌旅游生活" group-title="湖北地方台",宜昌旅游生活
+https://liveplay.ycrmt.cn/sxgd/lysh.m3u8
 #EXTINF:-1 tvg-name="湖北IPTV导视" group-title="湖北地方台",湖北IPTV导视
 http://hiliu.myds.me:18088/rtp/239.69.1.65:10030
 #EXTINF:-1 tvg-name="湖北影视" group-title="湖北地方台",湖北影视
@@ -12,5 +12,3 @@ http://hiliu.myds.me:18088/rtp/239.254.96.180:9160
 http://hiliu.myds.me:18088/rtp/239.254.96.177:9142
 #EXTINF:-1 tvg-name="湖北经视" group-title="湖北地方台",湖北经视
 http://hiliu.myds.me:18088/rtp/239.254.96.178:9148
-#EXTINF:-1 tvg-name="长阳综合" group-title="湖北地方台",长阳综合
-https://changyang-live21.cjyun.org/10114/s10114-cy1t.m3u8?auth_key=1798732799-ced13be0a8ae11efa7dfa7dfd677b8f3-0-69b7adceccbc5ea8f2cc6f34b34171af
