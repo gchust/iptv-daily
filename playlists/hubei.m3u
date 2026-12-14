@@ -1,8 +1,4 @@
 #EXTM3U
-# Verified at 2026-12-13T09:59:59+00:00; short media samples, no uptime guarantee.
-#EXTINF:-1 tvg-name="宜昌综合" group-title="湖北地方台",宜昌综合
-https://liveplay.ycrmt.cn/sxgd/zhpd.m3u8
-#EXTINF:-1 tvg-name="武汉一台新闻综合" group-title="湖北地方台",武汉一台新闻综合
-https://livestream.hannews.com.cn/hannews/1511-hannews.m3u8?txSecret=d5f030dd267db26d2311752e7cfcea76&txTime=6B352A80
-#EXTINF:-1 tvg-name="麻城综合" group-title="湖北地方台",麻城综合
-https://video.yscxy.cn:8888/mctv1.m3u8
+# Verified at 2026-12-14T10:19:37+00:00; short media samples, no uptime guarantee.
+#EXTINF:-1 tvg-name="湖北经视" group-title="湖北地方台",湖北经视
+http://hiliu.myds.me:18088/rtp/239.254.96.178:9148

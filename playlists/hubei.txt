@@ -1,4 +1,2 @@
 湖北地方台,#genre#
-宜昌综合,https://liveplay.ycrmt.cn/sxgd/zhpd.m3u8
-武汉一台新闻综合,https://livestream.hannews.com.cn/hannews/1511-hannews.m3u8?txSecret=d5f030dd267db26d2311752e7cfcea76&txTime=6B352A80
-麻城综合,https://video.yscxy.cn:8888/mctv1.m3u8
+湖北经视,http://hiliu.myds.me:18088/rtp/239.254.96.178:9148
