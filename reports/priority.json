@@ -1,11 +1,11 @@
 {
   "state": "ok",
-  "checked_at": "2026-12-27T02:00:30+00:00",
+  "checked_at": "2026-12-28T02:34:40+00:00",
   "sample_seconds": 20,
   "ocr_enabled": true,
   "runner": "GitHub Actions",
-  "run_url": "https://github.com/gchust/iptv-daily/actions/runs/52039733341",
-  "tested_urls": 32,
+  "run_url": "https://github.com/gchust/iptv-daily/actions/runs/52207972281",
+  "tested_urls": 17,
   "passed_urls": 2,
   "channels": [
     {
@@ -18,21 +18,20 @@
         "https://raw.githubusercontent.com/CCSH/IPTV/main/live.txt"
       ],
       "custom": false,
-      "checked_at": "2026-12-27T01:44:49+00:00",
+      "checked_at": "2026-12-28T02:23:35+00:00",
       "ok": true,
       "reason": "passed",
       "seconds": 20.0,
-      "frames": 499,
+      "frames": 483,
       "resolution": "1920x1080",
-      "audio_rms_db": -26.777327,
+      "audio_rms_db": -25.854183,
       "max_black_seconds": 0,
       "max_freeze_seconds": 0,
       "errors": [],
       "hls_progressed": true,
       "ocr_checked": true,
-      "ocr_elapsed_seconds": 0.45,
-      "elapsed_seconds": 14.39,
-      "retry_after": "incomplete_sample"
+      "ocr_elapsed_seconds": 1.0,
+      "elapsed_seconds": 14.65
     }
   ],
   "results": [
@@ -46,12 +45,20 @@
         "https://raw.githubusercontent.com/CCSH/IPTV/main/live.txt"
       ],
       "custom": false,
-      "checked_at": "2026-12-27T01:44:37+00:00",
-      "ok": false,
-      "reason": "invalid_or_unreachable_hls",
-      "error": "not an HLS playlist",
-      "elapsed_seconds": 0.1,
-      "retry_after": "incomplete_sample"
+      "checked_at": "2026-12-28T02:15:14+00:00",
+      "ok": true,
+      "reason": "passed",
+      "seconds": 19.78,
+      "frames": 598,
+      "resolution": "1280x720",
+      "audio_rms_db": -9.675229,
+      "max_black_seconds": 0,
+      "max_freeze_seconds": 0,
+      "errors": [],
+      "hls_progressed": true,
+      "ocr_checked": true,
+      "ocr_elapsed_seconds": 0.27,
+      "elapsed_seconds": 18.58
     },
     {
       "name": "湖北经视",
@@ -63,28 +70,11 @@
         "https://raw.githubusercontent.com/doubwing/iptv-5/main/list.txt"
       ],
       "custom": false,
-      "checked_at": "2026-12-27T01:44:47+00:00",
+      "checked_at": "2026-12-28T02:15:22+00:00",
       "ok": false,
       "reason": "invalid_or_unreachable_hls",
       "error": "<urlopen error timed out>",
       "elapsed_seconds": 8.01,
-      "retry_after": "invalid_or_unreachable_hls"
-    },
-    {
-      "name": "湖北经视",
-      "url": "http://119.36.148.115:59901/tsfile/live/1004_1.m3u8",
-      "group": "湖北",
-      "region": "湖北",
-      "kind": "地方台",
-      "sources": [
-        "https://raw.githubusercontent.com/bravenavigator/link/main/live.txt"
-      ],
-      "custom": false,
-      "checked_at": "2026-12-27T01:44:34+00:00",
-      "ok": false,
-      "reason": "invalid_or_unreachable_hls",
-      "error": "<urlopen error [Errno 111] Connection refused>",
-      "elapsed_seconds": 0.2,
       "retry_after": "invalid_or_unreachable_hls"
     },
     {
@@ -97,21 +87,20 @@
         "https://raw.githubusercontent.com/CCSH/IPTV/main/live.txt"
       ],
       "custom": false,
-      "checked_at": "2026-12-27T01:44:49+00:00",
+      "checked_at": "2026-12-28T02:23:35+00:00",
       "ok": true,
       "reason": "passed",
       "seconds": 20.0,
-      "frames": 499,
+      "frames": 483,
       "resolution": "1920x1080",
-      "audio_rms_db": -26.777327,
+      "audio_rms_db": -25.854183,
       "max_black_seconds": 0,
       "max_freeze_seconds": 0,
       "errors": [],
       "hls_progressed": true,
       "ocr_checked": true,
-      "ocr_elapsed_seconds": 0.45,
-      "elapsed_seconds": 14.39,
-      "retry_after": "incomplete_sample"
+      "ocr_elapsed_seconds": 1.0,
+      "elapsed_seconds": 14.65
     },
     {
       "name": "湖北经视",
@@ -121,15 +110,14 @@
       "kind": "地方台",
       "sources": [
         "https://raw.githubusercontent.com/CCSH/IPTV/main/live.txt",
-        "https://raw.githubusercontent.com/suxuang/myIPTV/main/%E6%A6%B4%E8%8A%92%E7%94%B5%E8%A7%86.txt",
-        "https://raw.githubusercontent.com/xiaoran67/update/main/output/simple/full.txt"
+        "https://raw.githubusercontent.com/suxuang/myIPTV/main/%E6%A6%B4%E8%8A%92%E7%94%B5%E8%A7%86.txt"
       ],
       "custom": false,
-      "checked_at": "2026-12-27T01:44:39+00:00",
+      "checked_at": "2026-12-28T02:23:35+00:00",
       "ok": false,
       "reason": "invalid_or_unreachable_hls",
       "error": "not an HLS playlist",
-      "elapsed_seconds": 0.12,
+      "elapsed_seconds": 0.06,
       "retry_after": "invalid_or_unreachable_hls"
     },
     {
@@ -142,22 +130,12 @@
         "https://raw.githubusercontent.com/CCSH/IPTV/main/live.txt"
       ],
       "custom": false,
-      "checked_at": "2026-12-27T01:44:39+00:00",
+      "checked_at": "2026-12-28T02:15:22+00:00",
       "ok": false,
-      "reason": "decode_failed",
-      "seconds": 0,
-      "frames": 0,
-      "resolution": null,
-      "audio_rms_db": null,
-      "max_black_seconds": 0,
-      "max_freeze_seconds": 0,
-      "errors": [
-        "[in#0 @ 0x55eb384c8380] Error opening input: Invalid data found when processing input",
-        "Error opening input file http://198.204.228.26/live/hbjs.m3u8.",
-        "Error opening input files: Invalid data found when processing input"
-      ],
-      "elapsed_seconds": 1.14,
-      "retry_after": "invalid_or_unreachable_hls"
+      "reason": "invalid_or_unreachable_hls",
+      "error": "not an HLS playlist",
+      "elapsed_seconds": 0.11,
+      "retry_after": "incomplete_sample"
     },
     {
       "name": "湖北经视",
@@ -169,7 +147,7 @@
         "data/custom.m3u"
       ],
       "custom": true,
-      "checked_at": "2026-12-27T01:44:47+00:00",
+      "checked_at": "2026-12-28T02:15:22+00:00",
       "ok": false,
       "reason": "identity_unconfirmed",
       "error": "<urlopen error timed out>",
@@ -196,16 +174,16 @@
         "https://raw.githubusercontent.com/CCSH/IPTV/main/live.txt"
       ],
       "custom": false,
-      "checked_at": "2026-12-27T01:44:36+00:00",
+      "checked_at": "2026-12-28T02:23:35+00:00",
       "ok": false,
       "reason": "invalid_or_unreachable_hls",
       "error": "not an HLS playlist",
-      "elapsed_seconds": 0.1,
+      "elapsed_seconds": 0.07,
       "retry_after": "invalid_or_unreachable_hls"
     },
     {
       "name": "湖北经视",
-      "url": "http://38.75.136.137:82/live2/hbtv.m3u8?id=hbjs&usign=MiTd8Zpp-QmTm6037_HuZQ@@Referer=https://m.hbtv.com.cn/@@",
+      "url": "http://38.75.136.137:82/live2/hbtv.m3u8?id=hbjs&usign=oxDjy9oRGBEEJBPW1GHEEA@@Referer=https://m.hbtv.com.cn/@@",
       "group": "湖北频道",
       "region": "湖北",
       "kind": "地方台",
@@ -213,11 +191,11 @@
         "https://raw.githubusercontent.com/CCSH/IPTV/main/live.txt"
       ],
       "custom": false,
-      "checked_at": "2026-12-27T01:44:36+00:00",
+      "checked_at": "2026-12-28T02:23:37+00:00",
       "ok": false,
       "reason": "invalid_or_unreachable_hls",
       "error": "not an HLS playlist",
-      "elapsed_seconds": 0.1,
+      "elapsed_seconds": 0.07,
       "retry_after": "invalid_or_unreachable_hls"
     },
     {
@@ -228,21 +206,24 @@
       "kind": "地方台",
       "sources": [
         "https://raw.githubusercontent.com/CCSH/IPTV/main/live.txt",
-        "https://raw.githubusercontent.com/CCSH/IPTV/main/assets/test.txt",
-        "https://raw.githubusercontent.com/bravenavigator/link/main/live.txt"
+        "https://raw.githubusercontent.com/CCSH/IPTV/main/assets/test.txt"
       ],
       "custom": false,
-      "checked_at": "2026-12-27T01:44:37+00:00",
+      "checked_at": "2026-12-28T02:23:36+00:00",
       "ok": false,
-      "reason": "incomplete_sample",
-      "seconds": 18.15,
-      "frames": 498,
-      "resolution": "1280x720",
-      "audio_rms_db": -12.916315,
+      "reason": "decode_failed",
+      "seconds": 0,
+      "frames": 0,
+      "resolution": null,
+      "audio_rms_db": null,
       "max_black_seconds": 0,
       "max_freeze_seconds": 0,
-      "errors": [],
-      "elapsed_seconds": 5.05,
+      "errors": [
+        "[in#0 @ 0x563025fb9380] Error opening input: Invalid data found when processing input",
+        "Error opening input file http://38.75.136.137:98/gslb/dsdqpub/hbjs.m3u8?auth=testpub.",
+        "Error opening input files: Invalid data found when processing input"
+      ],
+      "elapsed_seconds": 0.68,
       "retry_after": "decode_failed"
     },
     {
@@ -255,7 +236,7 @@
         "data/custom.m3u"
       ],
       "custom": true,
-      "checked_at": "2026-12-27T01:44:41+00:00",
+      "checked_at": "2026-12-28T02:23:40+00:00",
       "ok": false,
       "reason": "decode_failed",
       "seconds": 0,
@@ -265,46 +246,12 @@
       "max_black_seconds": 0,
       "max_freeze_seconds": 0,
       "errors": [
-        "[in#0 @ 0x56201a67b380] Error opening input: Connection timed out",
+        "[in#0 @ 0x5583a087e380] Error opening input: Connection timed out",
         "Error opening input file http://58.19.32.207:4022/rtp/239.254.96.178:9148.",
         "Error opening input files: Connection timed out"
       ],
       "elapsed_seconds": 5.06,
       "retry_after": "decode_failed"
-    },
-    {
-      "name": "湖北经视",
-      "url": "http://58.19.43.46:9901/tsfile/live/1017_1.m3u8",
-      "group": "",
-      "region": "湖北",
-      "kind": "地方台",
-      "sources": [
-        "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/%E5%9B%BD%E5%86%85%E7%94%B5%E8%A7%86%E5%8F%B0202509.m3u"
-      ],
-      "custom": false,
-      "checked_at": "2026-12-27T01:44:41+00:00",
-      "ok": false,
-      "reason": "invalid_or_unreachable_hls",
-      "error": "<urlopen error timed out>",
-      "elapsed_seconds": 8.01,
-      "retry_after": "invalid_or_unreachable_hls"
-    },
-    {
-      "name": "湖北经视",
-      "url": "http://58.19.43.46:9901/tsfile/live/1017_1.m3u8?key=txiptv&playlive=1&authid=0",
-      "group": "湖北",
-      "region": "湖北",
-      "kind": "地方台",
-      "sources": [
-        "https://raw.githubusercontent.com/bravenavigator/link/main/live.txt"
-      ],
-      "custom": false,
-      "checked_at": "2026-12-27T01:44:57+00:00",
-      "ok": false,
-      "reason": "invalid_or_unreachable_hls",
-      "error": "<urlopen error timed out>",
-      "elapsed_seconds": 8.01,
-      "retry_after": "invalid_or_unreachable_hls"
     },
     {
       "name": "湖北经视",
@@ -316,28 +263,11 @@
         "https://raw.githubusercontent.com/suxuang/myIPTV/main/back/ipv6.txt"
       ],
       "custom": false,
-      "checked_at": "2026-12-27T01:44:44+00:00",
+      "checked_at": "2026-12-28T02:15:22+00:00",
       "ok": false,
       "reason": "invalid_or_unreachable_hls",
       "error": "<urlopen error timed out>",
-      "elapsed_seconds": 8.01,
-      "retry_after": "invalid_or_unreachable_hls"
-    },
-    {
-      "name": "湖北经视",
-      "url": "http://59.173.243.210:9901/tsfile/live/1019_1.m3u8?key=txiptv&playlive=1&authid=0",
-      "group": "湖北",
-      "region": "湖北",
-      "kind": "地方台",
-      "sources": [
-        "https://raw.githubusercontent.com/bravenavigator/link/main/live.txt"
-      ],
-      "custom": false,
-      "checked_at": "2026-12-27T01:44:34+00:00",
-      "ok": false,
-      "reason": "invalid_or_unreachable_hls",
-      "error": "<urlopen error [Errno 111] Connection refused>",
-      "elapsed_seconds": 0.2,
+      "elapsed_seconds": 8.0,
       "retry_after": "invalid_or_unreachable_hls"
     },
     {
@@ -350,7 +280,7 @@
         "https://raw.githubusercontent.com/maowei1125/spider-iptv/main/source/multicast/%E6%B9%96%E5%8C%97-%E7%94%B5%E4%BF%A1-239.69.1.m3u"
       ],
       "custom": false,
-      "checked_at": "2026-12-27T01:44:41+00:00",
+      "checked_at": "2026-12-28T02:23:40+00:00",
       "ok": false,
       "reason": "decode_failed",
       "seconds": 0,
@@ -360,11 +290,11 @@
       "max_black_seconds": 0,
       "max_freeze_seconds": 0,
       "errors": [
-        "[in#0 @ 0x556de883f380] Error opening input: Connection timed out",
+        "[in#0 @ 0x55cce391b380] Error opening input: Connection timed out",
         "Error opening input file http://59.173.49.7:8787/rtp/239.69.1.41:9886.",
         "Error opening input files: Connection timed out"
       ],
-      "elapsed_seconds": 5.07,
+      "elapsed_seconds": 5.05,
       "retry_after": "decode_failed"
     },
     {
@@ -377,11 +307,11 @@
         "https://raw.githubusercontent.com/CCSH/IPTV/main/assets/test.txt"
       ],
       "custom": false,
-      "checked_at": "2026-12-27T01:44:41+00:00",
+      "checked_at": "2026-12-28T02:15:22+00:00",
       "ok": false,
       "reason": "invalid_or_unreachable_hls",
       "error": "<urlopen error timed out>",
-      "elapsed_seconds": 8.0,
+      "elapsed_seconds": 8.01,
       "retry_after": "invalid_or_unreachable_hls"
     },
     {
@@ -394,11 +324,11 @@
         "https://raw.githubusercontent.com/CCSH/IPTV/main/live.txt"
       ],
       "custom": false,
-      "checked_at": "2026-12-27T01:44:53+00:00",
+      "checked_at": "2026-12-28T02:15:14+00:00",
       "ok": false,
       "reason": "invalid_or_unreachable_hls",
       "error": "not an HLS playlist",
-      "elapsed_seconds": 0.13,
+      "elapsed_seconds": 0.21,
       "retry_after": "invalid_or_unreachable_hls"
     },
     {
@@ -411,118 +341,18 @@
         "https://raw.githubusercontent.com/CCSH/IPTV/main/live.txt"
       ],
       "custom": false,
-      "checked_at": "2026-12-27T01:44:39+00:00",
-      "ok": true,
-      "reason": "passed",
-      "seconds": 19.99,
+      "checked_at": "2026-12-28T02:15:33+00:00",
+      "ok": false,
+      "reason": "incomplete_sample",
+      "seconds": 19.04,
       "frames": 497,
       "resolution": "1280x720",
-      "audio_rms_db": -25.978846,
+      "audio_rms_db": -26.26004,
       "max_black_seconds": 0,
       "max_freeze_seconds": 0,
       "errors": [],
-      "hls_progressed": true,
-      "ocr_checked": true,
-      "ocr_elapsed_seconds": 0.76,
-      "elapsed_seconds": 17.41
-    },
-    {
-      "name": "湖北经视",
-      "url": "http://[2409:8087:4c0a:22:1::11]:6410/170000001115/UmaiCHAN63807203543e3/index.m3u8?AuthInfo=9kOOdBn7MFF%2F2bWjKgahUUAdKgLqNB5aOAUhcp5CeNLVCQ3pDe4nBySab%2B3xPL123aTSCRugzF2ABe36IIJw2evZbYdWUo0ffUw53bflDgU",
-      "group": "地方特色",
-      "region": "湖北",
-      "kind": "地方台",
-      "sources": [
-        "https://raw.githubusercontent.com/cjh19831115/Meroser/main/IPTV-tvbox.txt"
-      ],
-      "custom": false,
-      "checked_at": "2026-12-27T01:44:53+00:00",
-      "ok": false,
-      "reason": "invalid_or_unreachable_hls",
-      "error": "<urlopen error [Errno 101] Network is unreachable>",
-      "elapsed_seconds": 0.0,
-      "retry_after": "invalid_or_unreachable_hls"
-    },
-    {
-      "name": "湖北经视",
-      "url": "http://bk.myds.me:8899/rtp/239.254.96.178:9148",
-      "group": "华中地区",
-      "region": "湖北",
-      "kind": "地方台",
-      "sources": [
-        "https://raw.githubusercontent.com/huaxiong96/TVBOX/HEAD/IPTV/%E6%B9%96%E5%8C%97%E7%94%B5%E4%BF%A1%E7%BB%84%E6%92%AD.txt"
-      ],
-      "custom": false,
-      "checked_at": "2026-12-27T01:44:41+00:00",
-      "ok": false,
-      "reason": "decode_failed",
-      "seconds": 0,
-      "frames": 0,
-      "resolution": null,
-      "audio_rms_db": null,
-      "max_black_seconds": 0,
-      "max_freeze_seconds": 0,
-      "errors": [
-        "[in#0 @ 0x555fae9e9380] Error opening input: Connection timed out",
-        "Error opening input file http://bk.myds.me:8899/rtp/239.254.96.178:9148.",
-        "Error opening input files: Connection timed out"
-      ],
-      "elapsed_seconds": 5.13,
-      "retry_after": "decode_failed"
-    },
-    {
-      "name": "湖北经视",
-      "url": "http://bk.myds.me:8899/rtp/239.69.1.41:9886",
-      "group": "华中地区",
-      "region": "湖北",
-      "kind": "地方台",
-      "sources": [
-        "https://raw.githubusercontent.com/huaxiong96/TVBOX/HEAD/IPTV/%E6%B9%96%E5%8C%97%E7%94%B5%E4%BF%A1%E7%BB%84%E6%92%AD.txt"
-      ],
-      "custom": false,
-      "checked_at": "2026-12-27T01:44:51+00:00",
-      "ok": false,
-      "reason": "decode_failed",
-      "seconds": 0,
-      "frames": 0,
-      "resolution": null,
-      "audio_rms_db": null,
-      "max_black_seconds": 0,
-      "max_freeze_seconds": 0,
-      "errors": [
-        "[in#0 @ 0x558fe027c380] Error opening input: Connection timed out",
-        "Error opening input file http://bk.myds.me:8899/rtp/239.69.1.41:9886.",
-        "Error opening input files: Connection timed out"
-      ],
-      "elapsed_seconds": 5.11,
-      "retry_after": "decode_failed"
-    },
-    {
-      "name": "湖北经视",
-      "url": "http://dd.ikhs.cn:8880/udp/239.69.1.41:9886",
-      "group": "🔸湖北",
-      "region": "湖北",
-      "kind": "地方台",
-      "sources": [
-        "https://raw.githubusercontent.com/githubhc20/tv/main/tvv.txt"
-      ],
-      "custom": false,
-      "checked_at": "2026-12-27T01:44:37+00:00",
-      "ok": false,
-      "reason": "decode_failed",
-      "seconds": 0,
-      "frames": 0,
-      "resolution": null,
-      "audio_rms_db": null,
-      "max_black_seconds": 0,
-      "max_freeze_seconds": 0,
-      "errors": [
-        "[in#0 @ 0x55e069256380] Error opening input: Connection refused",
-        "Error opening input file http://dd.ikhs.cn:8880/udp/239.69.1.41:9886.",
-        "Error opening input files: Connection refused"
-      ],
-      "elapsed_seconds": 1.31,
-      "retry_after": "decode_failed"
+      "elapsed_seconds": 10.95,
+      "retry_after": "media_errors"
     },
     {
       "name": "湖北经视",
@@ -531,11 +361,10 @@
       "region": "湖北",
       "kind": "地方台",
       "sources": [
-        "data/custom.m3u",
-        "https://raw.githubusercontent.com/huaxiong96/TVBOX/HEAD/IPTV/%E6%B9%96%E5%8C%97%E7%94%B5%E4%BF%A1%E7%BB%84%E6%92%AD.txt"
+        "data/custom.m3u"
       ],
       "custom": true,
-      "checked_at": "2026-12-27T01:44:54+00:00",
+      "checked_at": "2026-12-28T02:15:14+00:00",
       "ok": false,
       "reason": "decode_failed",
       "seconds": 0,
@@ -545,65 +374,11 @@
       "max_black_seconds": 0,
       "max_freeze_seconds": 0,
       "errors": [
-        "[in#0 @ 0x5587cacc7380] Error opening input: Connection refused",
+        "[in#0 @ 0x558d3d023380] Error opening input: Connection refused",
         "Error opening input file http://hiliu.myds.me:18088/rtp/239.254.96.178:9148.",
         "Error opening input files: Connection refused"
       ],
-      "elapsed_seconds": 0.29,
-      "retry_after": "decode_failed"
-    },
-    {
-      "name": "湖北经视",
-      "url": "http://hiliu.myds.me:18088/rtp/239.69.1.41:9886",
-      "group": "华中地区",
-      "region": "湖北",
-      "kind": "地方台",
-      "sources": [
-        "https://raw.githubusercontent.com/huaxiong96/TVBOX/HEAD/IPTV/%E6%B9%96%E5%8C%97%E7%94%B5%E4%BF%A1%E7%BB%84%E6%92%AD.txt"
-      ],
-      "custom": false,
-      "checked_at": "2026-12-27T01:44:54+00:00",
-      "ok": false,
-      "reason": "decode_failed",
-      "seconds": 0,
-      "frames": 0,
-      "resolution": null,
-      "audio_rms_db": null,
-      "max_black_seconds": 0,
-      "max_freeze_seconds": 0,
-      "errors": [
-        "[in#0 @ 0x55cffda25380] Error opening input: Connection refused",
-        "Error opening input file http://hiliu.myds.me:18088/rtp/239.69.1.41:9886.",
-        "Error opening input files: Connection refused"
-      ],
-      "elapsed_seconds": 0.28,
-      "retry_after": "decode_failed"
-    },
-    {
-      "name": "湖北经视",
-      "url": "http://home.sylaigym.top:8887/rtp/239.69.1.41:9886",
-      "group": "湖北",
-      "region": "湖北",
-      "kind": "地方台",
-      "sources": [
-        "https://raw.githubusercontent.com/bravenavigator/link/main/live.txt"
-      ],
-      "custom": false,
-      "checked_at": "2026-12-27T01:44:54+00:00",
-      "ok": false,
-      "reason": "decode_failed",
-      "seconds": 0,
-      "frames": 0,
-      "resolution": null,
-      "audio_rms_db": null,
-      "max_black_seconds": 0,
-      "max_freeze_seconds": 0,
-      "errors": [
-        "[in#0 @ 0x5638e72cb380] Error opening input: Connection refused",
-        "Error opening input file http://home.sylaigym.top:8887/rtp/239.69.1.41:9886.",
-        "Error opening input files: Connection refused"
-      ],
-      "elapsed_seconds": 0.25,
+      "elapsed_seconds": 0.3,
       "retry_after": "decode_failed"
     },
     {
@@ -616,7 +391,7 @@
         "https://raw.githubusercontent.com/reysc/M3U8/master/lt.txt"
       ],
       "custom": false,
-      "checked_at": "2026-12-27T01:44:54+00:00",
+      "checked_at": "2026-12-28T02:15:14+00:00",
       "ok": false,
       "reason": "decode_failed",
       "seconds": 0,
@@ -626,118 +401,12 @@
       "max_black_seconds": 0,
       "max_freeze_seconds": 0,
       "errors": [
-        "[tcp @ 0x556d8b573b80] Failed to resolve hostname httpdvb.slave.homed.hrtn.net: Name or service not known",
-        "[in#0 @ 0x556d8b570380] Error opening input: Input/output error",
+        "[tcp @ 0x55d73495db80] Failed to resolve hostname httpdvb.slave.homed.hrtn.net: Name or service not known",
+        "[in#0 @ 0x55d73495a380] Error opening input: Input/output error",
         "Error opening input file http://httpdvb.slave.homed.hrtn.net/playurl?playtype=live&protocol=hls&accesstoken=R5D22D2B7U309E0093K7735BBEDIAC2DC601PBM3187915V10453Z6B7EDWE3620470C71&&playtoken=&programid=4200000145.m3u8."
       ],
-      "elapsed_seconds": 0.03,
+      "elapsed_seconds": 0.49,
       "retry_after": "decode_failed"
-    },
-    {
-      "name": "湖北经视",
-      "url": "http://huaweicdn.hb.chinamobile.com/PLTV/88888888/224/3221226639/1.m3u8",
-      "group": "地方",
-      "region": "湖北",
-      "kind": "地方台",
-      "sources": [
-        "https://raw.githubusercontent.com/xisohi/CHINA-IPTV/main/Unicast/hubei/mobile.txt"
-      ],
-      "custom": false,
-      "checked_at": "2026-12-27T01:44:55+00:00",
-      "ok": false,
-      "reason": "invalid_or_unreachable_hls",
-      "error": "<urlopen error [Errno 101] Network is unreachable>",
-      "elapsed_seconds": 16.02,
-      "retry_after": "invalid_or_unreachable_hls"
-    },
-    {
-      "name": "湖北经视",
-      "url": "http://laopo995mz.gicp.net:88/rtp/239.254.96.178:9148",
-      "group": "华中地区",
-      "region": "湖北",
-      "kind": "地方台",
-      "sources": [
-        "https://raw.githubusercontent.com/huaxiong96/TVBOX/HEAD/IPTV/%E6%B9%96%E5%8C%97%E7%94%B5%E4%BF%A1%E7%BB%84%E6%92%AD.txt"
-      ],
-      "custom": false,
-      "checked_at": "2026-12-27T01:44:39+00:00",
-      "ok": false,
-      "reason": "decode_failed",
-      "seconds": 0,
-      "frames": 0,
-      "resolution": null,
-      "audio_rms_db": null,
-      "max_black_seconds": 0,
-      "max_freeze_seconds": 0,
-      "errors": [
-        "[in#0 @ 0x55aad1ed3380] Error opening input: Connection refused",
-        "Error opening input file http://laopo995mz.gicp.net:88/rtp/239.254.96.178:9148.",
-        "Error opening input files: Connection refused"
-      ],
-      "elapsed_seconds": 0.69,
-      "retry_after": "decode_failed"
-    },
-    {
-      "name": "湖北经视",
-      "url": "http://laopo995mz.gicp.net:88/rtp/239.69.1.41:9886",
-      "group": "华中地区",
-      "region": "湖北",
-      "kind": "地方台",
-      "sources": [
-        "https://raw.githubusercontent.com/huaxiong96/TVBOX/HEAD/IPTV/%E6%B9%96%E5%8C%97%E7%94%B5%E4%BF%A1%E7%BB%84%E6%92%AD.txt"
-      ],
-      "custom": false,
-      "checked_at": "2026-12-27T01:44:41+00:00",
-      "ok": false,
-      "reason": "decode_failed",
-      "seconds": 0,
-      "frames": 0,
-      "resolution": null,
-      "audio_rms_db": null,
-      "max_black_seconds": 0,
-      "max_freeze_seconds": 0,
-      "errors": [
-        "[in#0 @ 0x56396a59a380] Error opening input: Connection refused",
-        "Error opening input file http://laopo995mz.gicp.net:88/rtp/239.69.1.41:9886.",
-        "Error opening input files: Connection refused"
-      ],
-      "elapsed_seconds": 0.47,
-      "retry_after": "decode_failed"
-    },
-    {
-      "name": "湖北经视",
-      "url": "http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN63807203543e3/index.m3u8?m3u8_level=2",
-      "group": "地方",
-      "region": "湖北",
-      "kind": "地方台",
-      "sources": [
-        "https://raw.githubusercontent.com/xisohi/CHINA-IPTV/main/Unicast/hubei/mobile.txt"
-      ],
-      "custom": false,
-      "checked_at": "2026-12-27T01:44:50+00:00",
-      "ok": false,
-      "reason": "invalid_or_unreachable_hls",
-      "error": "<urlopen error [Errno 101] Network is unreachable>",
-      "elapsed_seconds": 16.01,
-      "retry_after": "invalid_or_unreachable_hls"
-    },
-    {
-      "name": "湖北经视",
-      "url": "https://stream1.freetv.fun/a968f766a86c2a7690ca00cd8d3467ef79b4266675256e0e1f5b356aa8177fd2.m3u8",
-      "group": "新闻",
-      "region": "湖北",
-      "kind": "地方台",
-      "sources": [
-        "https://raw.githubusercontent.com/iptvjs/iptvjs.github.io/main/txt/ew_all.txt",
-        "https://raw.githubusercontent.com/bravenavigator/link/main/live.txt"
-      ],
-      "custom": false,
-      "checked_at": "2026-12-27T01:44:41+00:00",
-      "ok": false,
-      "reason": "invalid_or_unreachable_hls",
-      "error": "The read operation timed out",
-      "elapsed_seconds": 8.03,
-      "retry_after": "invalid_or_unreachable_hls"
     }
   ],
   "content_reviews": [
