@@ -1,45 +1,36 @@
 {
   "state": "ok",
-  "last_attempt_at": "2026-12-28T02:34:40+00:00",
-  "last_success_at": "2026-12-28T02:34:40+00:00",
+  "last_attempt_at": "2026-12-29T04:39:25+00:00",
+  "last_success_at": "2026-12-29T04:39:25+00:00",
   "sample_seconds": 20,
   "ocr_enabled": true,
-  "candidate_urls": 15106,
+  "candidate_urls": 20539,
   "tested_urls": 1600,
-  "passed_urls": 183,
-  "unique_channels": 167,
-  "regional_channels": 128,
+  "passed_urls": 147,
+  "unique_channels": 141,
+  "regional_channels": 109,
   "failed_sources": [
-    "githubhc20 TV",
     "okay 汇集",
-    "iptvjs 汇集",
-    "Meroser IPTV",
-    "CHINA-IPTV 湖北移动",
-    "Akira IPTV",
-    "imDazui 国内电视台",
-    "xiaoran67 汇集",
-    "bravenavigator 地方台",
-    "huaxiong96 湖北电信组播",
     "jmheqiao 地方频道"
   ],
   "runner": "GitHub Actions",
-  "run_url": "https://github.com/gchust/iptv-daily/actions/runs/52207972281",
-  "duration_seconds": 1193.7,
+  "run_url": "https://github.com/gchust/iptv-daily/actions/runs/52447406486",
+  "duration_seconds": 1319.6,
   "publication_note": "Only URLs passing this run are published.",
   "requested_channels": [
     {
       "name": "湖北经视",
-      "tested_urls": 17,
-      "passed_urls": 2,
+      "tested_urls": 32,
+      "passed_urls": 0,
       "failure_reasons": {
-        "invalid_or_unreachable_hls": 8,
+        "invalid_or_unreachable_hls": 18,
+        "media_timeout": 2,
         "identity_unconfirmed": 1,
-        "decode_failed": 5,
-        "incomplete_sample": 1
+        "decode_failed": 11
       }
     }
   ],
-  "hubei_channels": 8,
+  "hubei_channels": 4,
   "wuhan_channels": 2,
   "upstream_count": 22
 }
