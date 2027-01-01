@@ -1,6 +1,7 @@
 湖北地方台,#genre#
 孝感生活,http://103.38.82.178:5006/relay/gdy-3683-1114.m3u8
+宜昌旅游生活,https://liveplay.ycrmt.cn/sxgd/lysh.m3u8
+宜昌综合,https://liveplay.ycrmt.cn/sxgd/zhpd.m3u8
 江夏综合,http://59.175.226.142:280/gb28181/xwzh.m3u8
 湖北经视,http://8.138.7.223/so/tool/live/20261205081545_00008.m3u8
-长阳综合,https://changyang-live21.cjyun.org/10114/s10114-cy1t.m3u8?auth_key=1798732799-ced13be0a8ae11efa7dfa7dfd677b8f3-0-69b7adceccbc5ea8f2cc6f34b34171af
 麻城综合,https://video.yscxy.cn:8888/mctv1.m3u8
