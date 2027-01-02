@@ -1,7 +1,8 @@
 湖北地方台,#genre#
 孝感生活,http://103.38.82.178:5006/relay/gdy-3683-1114.m3u8
 宜昌旅游生活,https://liveplay.ycrmt.cn/sxgd/lysh.m3u8
-宜昌综合,https://liveplay.ycrmt.cn/sxgd/zhpd.m3u8
-江夏综合,http://59.175.226.142:280/gb28181/xwzh.m3u8
+宜昌综合,http://liveplay.ycrmt.cn/sxgd/zhpd.m3u8
+恩施综合,https://46240.hlsplay.aodianyun.com/tv_radio_46240/tv_channel_3724.m3u8?auth_key=3343948639-0-0-2013033e7387b223462cf589f42165be&extra_key=4dFR5nbE7e2wlPVt9fGW3I9dMs_6vOMmMulksfXRVMRZ3McWXFl1B_KcjKTbOtI9v7tGfC2nyigdP5WWERhRbM_nvplj2wnihrjeodS3JaBXawhq5XkOojpCQYLTbZhvBqhEhsWBDE8UyWGd-NcD3diruTU0EWem6iYqOFvYAhE
+江夏综合,http://59.175.226.142:280/gb28181/xwzh.m3u8?zhubd
 湖北经视,http://8.138.7.223/so/tool/live/20261205081545_00008.m3u8
-麻城综合,https://video.yscxy.cn:8888/mctv1.m3u8
+随州农村,https://34766.hlsplay.aodianyun.com/guangdianyun_34766/tv_channel_305.m3u8?auth_key=3302215637-0-0-ced6f406c4ff6e16edb0959f7d6600c5&extra_key=Z7grDZO4e_1OJTbTzz9CB1XhDyBay1lf_GPwKh_Q1ye7qTAt80lk4bAnyqM1YtS7-cCnEE600CDUMfLyba0O3pOROiZm7BHYTGFQuWxWiS176QsQu9OY_VTcvIkwzij3U_hgBqEW2Ko-M2oKgnFWVKgLft8SROIMGz1ZpWAPorQ
